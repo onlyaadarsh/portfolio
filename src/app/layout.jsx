@@ -2,6 +2,7 @@ import Navbar from '@/components/layout/navbar';
 import Footer from '@/components/layout/footer';
 import ClientProviders from '@/components/providers/client-providers';
 import { SpeedInsights } from '@vercel/speed-insights/next';
+import { Analytics } from '@vercel/analytics/next';
 
 // CSS reset
 import 'the-new-css-reset/css/reset.css';
@@ -130,6 +131,7 @@ export default function RootLayout({ children }) {
 					<Footer />
 				</ClientProviders>
 				<SpeedInsights />
+				<Analytics />
 			</body>
 		</html>
 	);
